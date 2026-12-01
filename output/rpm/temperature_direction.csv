@@ -1,0 +1,3 @@
+direction,window_id,start,k,end_minus_start_z,end_minus_start_C,recurrence_mirror_max_abs_difference
+Naik,64,2022-05-09T00:00:00+07:00,1,1.252511263,3.5,2.980232239e-07
+Turun,65,2022-05-11T00:00:00+07:00,1,-1.237406015,-2.5,2.384185791e-07

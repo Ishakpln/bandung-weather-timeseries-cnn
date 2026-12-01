@@ -2,6 +2,7 @@
 data/** -text whitespace=cr-at-eol
 output/** -text whitespace=cr-at-eol
 reports/** -text whitespace=cr-at-eol
+legacy_cnn/** -text whitespace=cr-at-eol
 *.pdf binary
 *.png binary
 *.pt binary

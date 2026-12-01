@@ -1,4 +1,4 @@
-"""Run EDA stages; add --with-cnn for representations, patterns, and the paper."""
+"""Run EDA stages; add --with-rpm for RPM visualization, insights, and the report."""
 import subprocess
 import sys
 from pathlib import Path
@@ -12,23 +12,26 @@ import stage5_patterns
 
 def main():
     parser = raw_argument(__doc__)
-    parser.add_argument("--with-cnn", action="store_true", help="Train CNN, analyze patterns, build and verify the report")
-    parser.add_argument("--epochs", type=int, default=150)
+    parser.add_argument("--with-rpm", action="store_true", help="Build RPM visualizations, insights, and the verified report")
+    parser.add_argument("--exploratory-grouping", action="store_true", help="Add optional descriptive grouping with --with-rpm")
     args = parser.parse_args()
+    if args.exploratory_grouping and not args.with_rpm:
+        parser.error("--exploratory-grouping requires --with-rpm")
     raw = resolve_raw(args.raw)
     for module in (stage1_validation, stage2_eda, stage3_preprocessing,
                    stage4_visualization, stage5_patterns):
         module.run(raw)
     root = Path(__file__).resolve().parents[1]
     subprocess.run([sys.executable, str(root/"src/verify_results.py"), "--raw", str(raw)], check=True)
-    if args.with_cnn:
-        for script, extra in [("stage6_cnn_experiments.py", ["--epochs", str(args.epochs)]),
-                              ("stage7_visual_interpretation.py", []), ("build_ieee_report.py", []),
-                              ("verify_cnn_results.py", [])]:
-            subprocess.run([sys.executable, str(root/"src"/script), *extra], check=True, cwd=root)
-        print("SELESAI: EDA, representasi CNN, pola, dan laporan IEEE. Tidak ada forecasting.")
+    if args.with_rpm:
+        grouping = ["--exploratory-grouping"] if args.exploratory_grouping else []
+        for script, extra in [("stage6_rpm_visualization.py", ["--raw", str(raw)]),
+                              ("stage7_rpm_insight.py", grouping), ("build_ieee_report.py", []),
+                              ("verify_rpm_results.py", [])]:
+            subprocess.run([sys.executable, "-B", str(root/"src"/script), *extra], check=True, cwd=root)
+        print("SELESAI: EDA, visualisasi RPM, analisis pola, dan laporan IEEE.", flush=True)
     else:
-        print("SELESAI: tahap 1–5; gunakan --with-cnn untuk eksperimen dan laporan lengkap.")
+        print("SELESAI: tahap 1–5. Gunakan --with-rpm untuk analisis dan laporan lengkap.")
 
 
 if __name__ == "__main__":

@@ -1,16 +1,10 @@
-# Laporan penelitian
+# Laporan penelitian cuaca Bandung
 
-Deliverable utama yang diperbarui:
+- [Laporan IEEE A4 dua kolom](13524022_13524063_Visualisasi_RPM_IEEE_Format.pdf)
+- [Sumber Markdown laporan IEEE](13524022_13524063_Visualisasi_RPM_IEEE_Format.md)
+- [Panduan membaca RPM, temuan, dan keterbatasan](09_rpm_insight.md)
+- [Manifest laporan](report_manifest.json) dan [pratinjau setiap halaman](../output/report_preview/)
 
-- [Laporan IEEE PDF](13524022_13524063_Visualisasi_CNN_IEEE_Format.pdf)
-- [Sumber Markdown laporan yang sama](13524022_13524063_Visualisasi_CNN_IEEE_Format.md)
-- [Analisis pola dan validasi CNN](08_pattern_analysis_validation.md)
+Laporan IEEE menggabungkan tiga skala waktu dan mencatat pilihan k=1 untuk jendela 48 jam. Tabel sumber dan gambar dapat ditelusuri melalui [manifest visualisasi](../output/rpm/visualization_manifest.json) dan [manifest analisis](../output/rpm/insight_manifest.json). Laporan tahap 01–06 mendokumentasikan audit, persiapan data, dan EDA. Laporan lama tersedia melalui `legacy_cnn/reports/` dan tag `cnn-version`.
 
-`07_cnn_paper.md` dan `.pdf` merupakan salinan laporan utama dengan nama lama agar tautan tetap berfungsi.
-Laporan 01–06 mencatat tahap persiapan/EDA yang dibuat sebelum eksperimen CNN. Kandidat target
-forecasting dalam laporan 06 adalah rencana awal, bukan metode yang diterapkan pada penelitian sekarang.
-Tujuan aktif adalah visualisasi, pembelajaran representasi, pengelompokan window, dan interpretasi pola.
-
-Versi sebelum revisi disimpan di `archive/`. Angka dan grafik eksperimen terkini mengacu pada
-`output/cnn/results.json`, `pattern_results.json`, dan manifest terkait. Script pembangun laporan:
-`src/build_ieee_report.py`; pemeriksaan akhir: `src/verify_cnn_results.py`.
+Bangun ulang dengan `.\.venv\Scripts\python.exe src/run_all.py --with-rpm`. Untuk membangun ulang laporan dari artefak yang sudah diverifikasi, jalankan `src/build_ieee_report.py` dan `src/verify_rpm_results.py` dengan Python di lingkungan proyek.

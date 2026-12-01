@@ -1,16 +1,19 @@
 {
   "status": "passed",
-  "canonical_pdf": "13524022_13524063_Visualisasi_CNN_IEEE_Format.pdf",
-  "pattern_manifest_sha256": "1cc0416b4ed49ccb5871a253c24b1b981279f3bbd573b788b39f36ecea097479",
-  "builder_sha256": "01bf8592c98879ca75f38f1bb29c3eae693b521c35d09ee78a719016bb6d0784",
-  "artifacts": {
-    "reports\\13524022_13524063_Visualisasi_CNN_IEEE_Format.pdf": "9a7a19492f102c68a48517aa438c29c348a521d025734b699447f69fc66127f9",
-    "reports\\13524022_13524063_Visualisasi_CNN_IEEE_Format.md": "e89c890ca32eee341be07bc7f64cb1434cdcf89f2bbd7409e1bcd0fdc23e9746",
-    "reports\\07_cnn_paper.md": "e89c890ca32eee341be07bc7f64cb1434cdcf89f2bbd7409e1bcd0fdc23e9746",
-    "reports\\07_cnn_paper.pdf": "9a7a19492f102c68a48517aa438c29c348a521d025734b699447f69fc66127f9",
-    "reports\\08_pattern_analysis_validation.md": "c7521e9bc6ab58b9fad55f03de1fbbd7ff29fdd3fc1e4fc41b9e9899189d728c"
+  "canonical_pdf": "13524022_13524063_Visualisasi_RPM_IEEE_Format.pdf",
+  "insight_manifest_sha256": "6fb80fb74408568a59efedd2adbcd8ac686559ab23fc619114725e3983135403",
+  "builder_sha256": "26ae432bb7d727efbf761c64d664191b364838521ebac62c84cbb10f7d718303",
+  "inputs": {
+    "output/tables/source_metadata.json": "2331f641bb223caa284aa42b01b0d18d941a9488c8b7288ce896893516cff8bd"
   },
-  "layout": "A4, two columns, 10pt embedded Times New Roman; IEEE-style course report",
-  "figure_count": 8,
-  "table_count": 7
+  "artifacts": {
+    "reports/13524022_13524063_Visualisasi_RPM_IEEE_Format.md": "9fedd552420db22dc472ca43c29df33cd29063e266849f6b58116c673372f169",
+    "reports/13524022_13524063_Visualisasi_RPM_IEEE_Format.pdf": "8bfbcb0de91a08845b94057bb3b7eff9efdf52834b774cf3b0f835803ef61d73",
+    "output/report_preview/page_01.png": "a30a1b05b081d58414ba2ef262851e543ac26136dfc5d14882bb221ebf60971d",
+    "output/report_preview/page_02.png": "e18dc2e4b65e2d3360633921ab3a1bc09f7eb31f1da619bc44b0f4a743955a09"
+  },
+  "layout": "A4, dua kolom, Times New Roman tertanam, gaya IEEE",
+  "figure_count": 4,
+  "table_count": 3,
+  "pdf_pages": 2
 }

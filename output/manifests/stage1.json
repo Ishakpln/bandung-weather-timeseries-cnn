@@ -1,7 +1,7 @@
 {
   "stage": 1,
   "status": "passed",
-  "completed_at_jakarta": "2026-11-05T14:36:23.830799+07:00",
+  "completed_at_jakarta": "2026-12-01T15:36:46.419637+07:00",
   "raw_file": "data\\raw\\BandungRawWeather.csv",
   "raw_sha256": "8e3b4eda200da0b49fb416ec5bd985e8ac2c413dd24ab59fe140c649046ee469",
   "code_sha256": {
@@ -19,11 +19,11 @@
     },
     {
       "path": "output\\tables\\source_metadata.json",
-      "sha256": "909618ea5b4ce50f8e70aaf7f913a637b2585ac7c8320edc0bd31449a5c80cbd"
+      "sha256": "2331f641bb223caa284aa42b01b0d18d941a9488c8b7288ce896893516cff8bd"
     },
     {
       "path": "output\\tables\\environment.json",
-      "sha256": "4723ff41b8442ef3d831f1ec1fc51298675ec3a51d5024152790bc360f4214f2"
+      "sha256": "e5bb4f3daeb4d8f2c1d2250f3e777c5642a2d3ed44b07b8b62a0d608419000d1"
     },
     {
       "path": "reports\\01_data_validation.md",

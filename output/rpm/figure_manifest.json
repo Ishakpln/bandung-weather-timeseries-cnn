@@ -1,0 +1,221 @@
+{
+  "dpi": 300,
+  "figures": [
+    {
+      "file": "figures/temperature_direction.png",
+      "caption": "Dua jendela aktual dengan perubahan suhu terbesar antara blok awal dan akhir. RPM (shared) memberi tanda selisih. Rekurensi hanya mengukur kemiripan.",
+      "mode": "shared + rekurensi",
+      "width_px": 2683,
+      "height_px": 1564,
+      "sha256": "514e608df7ef537763f6413ebeda10f561184f9895da74af143bf5d2e2b24ed8"
+    },
+    {
+      "file": "figures/cross_variable.png",
+      "caption": "Suhu, kelembapan, dan tutupan awan pada waktu yang sama (shared, skala tetap per variabel).",
+      "mode": "shared",
+      "width_px": 2431,
+      "height_px": 938,
+      "sha256": "dfbb0376a35d1a4f79df5f8641e3011e8bb1ecec6f0327ca39aa30f496b96808"
+    },
+    {
+      "file": "figures/event_rpm.png",
+      "caption": "Kandidat anomali suhu dan jam puncak di hari hujan teratas yang tercakup (shared). Garis menandai segmen kejadian pada kedua sumbu RPM.",
+      "mode": "shared",
+      "width_px": 2314,
+      "height_px": 1684,
+      "sha256": "322695ec3742ec4f62c812a2d4c94e39205bd5195196d7d12ae218fe09286523"
+    },
+    {
+      "file": "figures/gallery_temperature_2m.png",
+      "caption": "Suhu untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1890,
+      "height_px": 1773,
+      "sha256": "0411f7c963a58f5a73c31567547d82e4e0f3d92bf388c95bd811fd85eee3cb48"
+    },
+    {
+      "file": "figures/gallery_relative_humidity_2m.png",
+      "caption": "Kelembapan untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1890,
+      "height_px": 1773,
+      "sha256": "468780b7c86c5ddd8a1692e302e30e09c03200b898895efdbfddb097a1fe0c5f"
+    },
+    {
+      "file": "figures/gallery_dew_point_2m.png",
+      "caption": "Titik embun untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1891,
+      "height_px": 1772,
+      "sha256": "2b7b295502fd9d894ac28951e2753aa43f2a1976d773f5a4a707de1fa6d59d2f"
+    },
+    {
+      "file": "figures/gallery_precipitation.png",
+      "caption": "Presipitasi untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1889,
+      "height_px": 1768,
+      "sha256": "2e54c7ae04cf91881e1c9d59291af50ef73808a4030287c5b9655e10b1e92311"
+    },
+    {
+      "file": "figures/gallery_pressure_msl.png",
+      "caption": "Tekanan muka laut untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1890,
+      "height_px": 1773,
+      "sha256": "85e75af46ef69c4bc08dbc1b516bb3807c5c23f92c43dda8e484234ef88804eb"
+    },
+    {
+      "file": "figures/gallery_cloud_cover.png",
+      "caption": "Tutupan awan untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1889,
+      "height_px": 1768,
+      "sha256": "7a367ce6e120a07274d2633e6f51b636a7359e5c7c3b458c41b8e3e6ef96bae0"
+    },
+    {
+      "file": "figures/gallery_wind_speed_10m.png",
+      "caption": "Kecepatan angin untuk contoh JJA kering dan DJF basah. Paper (atas), shared (bawah). Sumbu mendatar adalah waktu pembanding.",
+      "mode": "paper + shared",
+      "width_px": 1890,
+      "height_px": 1767,
+      "sha256": "bc1a62096024a6752fc811ead888a4541073bd6123d37574b1ccec245698d4d6"
+    },
+    {
+      "file": "figures/monthly_temperature_2m.png",
+      "caption": "Rata-rata RPM Suhu menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "1a0b2782c8a12832f2df4c70b55458c21d808b20ef588d2b02aa4a014ddfdd6c"
+    },
+    {
+      "file": "figures/groups_temperature_2m.png",
+      "caption": "Rata-rata RPM Suhu menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2729,
+      "height_px": 1384,
+      "sha256": "d1a3afef52e3d8ff82b8703a6051f186b3eeea48cd1dcf686aeaa27ad915f54e"
+    },
+    {
+      "file": "figures/monthly_relative_humidity_2m.png",
+      "caption": "Rata-rata RPM Kelembapan menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "516ac3b003e2487a4a52582d0f87e01e7b86620d477e1e03133d36d641802293"
+    },
+    {
+      "file": "figures/groups_relative_humidity_2m.png",
+      "caption": "Rata-rata RPM Kelembapan menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2729,
+      "height_px": 1384,
+      "sha256": "3d5e8af5ba044dab5d195552e25665c631c463d16f16d28fe4c2cdfc997dc32b"
+    },
+    {
+      "file": "figures/monthly_dew_point_2m.png",
+      "caption": "Rata-rata RPM Titik embun menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "d4d3c58ee50d14c801908a265d58b48a3e823a7e03584aaab02d8b6a4962955c"
+    },
+    {
+      "file": "figures/groups_dew_point_2m.png",
+      "caption": "Rata-rata RPM Titik embun menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2725,
+      "height_px": 1384,
+      "sha256": "17d45abe1a29b7f331169df08d48eca05871dcac1fdc71f857a2b1dd1bbb4c86"
+    },
+    {
+      "file": "figures/monthly_precipitation.png",
+      "caption": "Rata-rata RPM Presipitasi menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "2d58437184f2a93917b19f7fcad4acb43b9e7ebca14d546999f86e475e8b8e1b"
+    },
+    {
+      "file": "figures/groups_precipitation.png",
+      "caption": "Rata-rata RPM Presipitasi menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 1384,
+      "sha256": "d273a4c18e962ea21547bc8659d1fb7f87b27be391a0b765d56382a593cafd73"
+    },
+    {
+      "file": "figures/monthly_pressure_msl.png",
+      "caption": "Rata-rata RPM Tekanan muka laut menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "5ec822462797372b8a7a62c59f1e3df3a72a66ec4cfd74625977c40a8f91d7b5"
+    },
+    {
+      "file": "figures/groups_pressure_msl.png",
+      "caption": "Rata-rata RPM Tekanan muka laut menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2729,
+      "height_px": 1384,
+      "sha256": "a1137ff25dfafa9efff677a1066b825e5e363161a46daafd9d14b9b51134a42c"
+    },
+    {
+      "file": "figures/monthly_cloud_cover.png",
+      "caption": "Rata-rata RPM Tutupan awan menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "68cf0d643acb7b31fe83728e5f29f4dffd2f3e7e8cfdae8cc90002d38365ada0"
+    },
+    {
+      "file": "figures/groups_cloud_cover.png",
+      "caption": "Rata-rata RPM Tutupan awan menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 1384,
+      "sha256": "bef23a50f4d13551410f4170956b5d6461d90fb056c097b25ad29f7e3f3453de"
+    },
+    {
+      "file": "figures/monthly_wind_speed_10m.png",
+      "caption": "Rata-rata RPM Kecepatan angin menurut bulan awal (shared).",
+      "mode": "shared",
+      "width_px": 2727,
+      "height_px": 2174,
+      "sha256": "ff278e454b3d96267f1b5a72534081e8c89c17f3b22729da2be401b07e2ecdc9"
+    },
+    {
+      "file": "figures/groups_wind_speed_10m.png",
+      "caption": "Rata-rata RPM Kecepatan angin menurut musim kalender dan status hujan (shared). Panel basah − kering memakai batas warna yang sama.",
+      "mode": "shared",
+      "width_px": 2725,
+      "height_px": 1384,
+      "sha256": "9a945cfb3408cde9ad2139269ad6137d2e1b398d0eb47a34894fd1baa23bb1a9"
+    },
+    {
+      "file": "figures/scale_168h.png",
+      "caption": "Contoh RPM mingguan (shared) untuk tujuh variabel.",
+      "mode": "shared",
+      "width_px": 1556,
+      "height_px": 3844,
+      "sha256": "e1eec6a6053d7109c32b2807de776446fb30917efb6c4fb4c0bb282982f7fd86"
+    },
+    {
+      "file": "figures/scale_year.png",
+      "caption": "RPM tahunan dari rerata harian (shared) untuk tujuh variabel.",
+      "mode": "shared",
+      "width_px": 3123,
+      "height_px": 3844,
+      "sha256": "d5b3ad989dec5e9c9dfdbe2427b3d2eb05d14e9607595061f56ca4fa973ffac6"
+    },
+    {
+      "file": "figures/similarity_groups.png",
+      "caption": "Rata-rata jarak Euclidean citra suhu (RPM paper dan rekurensi), dibagi akar jumlah piksel untuk grafik.",
+      "mode": "paper + rekurensi",
+      "width_px": 3034,
+      "height_px": 1114,
+      "sha256": "58ae5f266512c751fb0f43082ce75d6ae203735b560d9d437217596160cd97c3"
+    }
+  ]
+}

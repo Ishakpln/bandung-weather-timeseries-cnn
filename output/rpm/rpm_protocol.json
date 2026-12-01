@@ -1,0 +1,95 @@
+{
+  "observations": 35064,
+  "factors": {
+    "48h": 1,
+    "168h": 6,
+    "year": 7
+  },
+  "factor_candidates": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "factor_selection_period": [
+    2022,
+    2023,
+    2024
+  ],
+  "max_pooled_rmse": 0.5,
+  "shared_abs_max": {
+    "temperature_2m": 4.711554107745883,
+    "relative_humidity_2m": 4.903244993804486,
+    "dew_point_2m": 5.864497950008298,
+    "precipitation": 7.034596611079739,
+    "pressure_msl": 4.895759829009549,
+    "cloud_cover": 7.0134621718598025,
+    "wind_speed_10m": 6.2013791102575935
+  },
+  "constant_windows": {
+    "temperature_2m": {
+      "48h": 0,
+      "168h": 0,
+      "year": 0
+    },
+    "relative_humidity_2m": {
+      "48h": 0,
+      "168h": 0,
+      "year": 0
+    },
+    "dew_point_2m": {
+      "48h": 0,
+      "168h": 0,
+      "year": 0
+    },
+    "precipitation": {
+      "48h": 75,
+      "168h": 0,
+      "year": 0
+    },
+    "pressure_msl": {
+      "48h": 0,
+      "168h": 0,
+      "year": 0
+    },
+    "cloud_cover": {
+      "48h": 10,
+      "168h": 0,
+      "year": 0
+    },
+    "wind_speed_10m": {
+      "48h": 0,
+      "168h": 0,
+      "year": 0
+    }
+  },
+  "wet_hour_mm_gt": 0,
+  "wet_window_wet_pct_gt": 0,
+  "dry_window_rain_sum_mm_eq": 0,
+  "season_months": {
+    "DJF": [
+      1,
+      2,
+      12
+    ],
+    "MAM": [
+      3,
+      4,
+      5
+    ],
+    "JJA": [
+      6,
+      7,
+      8
+    ],
+    "SON": [
+      9,
+      10,
+      11
+    ]
+  },
+  "year_points": 365,
+  "annual_paa_days": 7,
+  "year_excludes_feb29": true
+}
